@@ -1,0 +1,31 @@
+{
+  "scraping": {
+    "max_depth": 4,
+    "rate_limit": 1.5,
+    "exclude_patterns": [
+      "nav",
+      "footer",
+      ".Header",
+      ".Footer", 
+      ".sidebar",
+      ".TableOfContents",
+      ".breadcrumb-item"
+    ],
+    "include_patterns": [
+      "/en/",
+      "/docs/"
+    ],
+    "respect_robots_txt": true,
+    "user_agent": "DocumentationMCPGenerator/1.0.0 (GitHub Docs)"
+  },
+  "generator": {
+    "server_description": "GitHub Documentation MCP Server",
+    "include_search": true,
+    "include_logging": true
+  },
+  "notes": [
+    "Optimized for GitHub documentation structure",
+    "Excludes navigation and UI elements",
+    "Focuses on English documentation content"
+  ]
+}

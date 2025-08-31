@@ -1,0 +1,11 @@
+{
+  "scraping": {
+    "max_depth": 2,
+    "rate_limit": 1.0,
+    "respect_robots_txt": true
+  },
+  "generator": {
+    "include_search": true,
+    "include_logging": false
+  }
+}

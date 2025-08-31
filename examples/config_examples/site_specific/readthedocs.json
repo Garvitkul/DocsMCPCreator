@@ -1,0 +1,30 @@
+{
+  "scraping": {
+    "max_depth": 6,
+    "rate_limit": 2.0,
+    "exclude_patterns": [
+      ".wy-nav-side",
+      ".wy-nav-top",
+      ".rst-footer-buttons",
+      ".rst-versions",
+      ".ethical-sidebar",
+      ".injected"
+    ],
+    "include_patterns": [
+      "/en/latest/",
+      "/en/stable/"
+    ],
+    "respect_robots_txt": true,
+    "user_agent": "DocumentationMCPGenerator/1.0.0 (ReadTheDocs)"
+  },
+  "generator": {
+    "server_description": "ReadTheDocs Documentation MCP Server",
+    "include_search": true,
+    "include_logging": true
+  },
+  "notes": [
+    "Optimized for ReadTheDocs Sphinx documentation",
+    "Excludes Sphinx navigation and version selectors",
+    "Focuses on latest/stable versions"
+  ]
+}
